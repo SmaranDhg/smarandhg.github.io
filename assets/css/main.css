@@ -47,10 +47,11 @@ a{ color:var(--amber); }
 }
 .nav .mark{
   width:38px;height:38px;border:1.5px solid var(--line-dim);border-radius:2px;
-  display:flex;align-items:center;justify-content:center;
+  display:flex;align-items:center;justify-content:center;padding:6px;
   font-family:'Big Shoulders Display'; font-weight:800; font-size:16px;
   color:var(--line); text-decoration:none;
 }
+.nav .mark img{ width:100%; height:100%; object-fit:contain; display:block; }
 .nav ul{ list-style:none; display:flex; gap:28px; margin:0; padding:0; }
 .nav a{
   color:var(--line); text-decoration:none; font-family:'IBM Plex Mono'; font-size:12px;
